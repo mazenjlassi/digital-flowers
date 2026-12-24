@@ -2,7 +2,7 @@
 
 ![Digital flowers bouquet rendered from code](output/poster.png)
 
-▶️ **[Watch the 15-second video (intro + loop)](output/digital_flowers.mp4)** · 🔍 [Close-up still](output/closeup.png)
+▶️ **[Watch it live](https://mazenjlassi.github.io/digital-flowers/)** · 📥 [MP4 (15 s, intro + loop)](output/digital_flowers.mp4) · 🔍 [Close-up still](output/closeup.png)
 
 A procedurally generated bouquet that exists only as code — every lily petal,
 rose, leaf, sheet of wrapping paper, ribbon and the morpho butterfly is
